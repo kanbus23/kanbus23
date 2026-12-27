@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="kanbus23 focus areas">
+  <rect width="1200" height="280" rx="18" fill="#15191C"/>
+  <text x="48" y="52" fill="#F3F6F1" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">Current focus</text>
+  <text x="250" y="52" fill="#B7C2BA" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18">small tools, measured on their own example inputs</text>
+
+  <rect x="40" y="78" width="352" height="166" rx="14" fill="#1C2226" stroke="#2C3632"/>
+  <rect x="40" y="78" width="8" height="166" rx="4" fill="#2DFF9A"/>
+  <text x="72" y="122" fill="#2DFF9A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.4">01  TOKENIZATION</text>
+  <text x="72" y="160" fill="#F3F6F1" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="650">Byte-level BPE</text>
+  <text x="72" y="194" fill="#B7C2BA" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17">Train merges, round-trip text,</text>
+  <text x="72" y="220" fill="#B7C2BA" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17">and measure fertility.</text>
+
+  <rect x="424" y="78" width="352" height="166" rx="14" fill="#1C2226" stroke="#2C3632"/>
+  <rect x="424" y="78" width="8" height="166" rx="4" fill="#C6FF4A"/>
+  <text x="456" y="122" fill="#C6FF4A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.4">02  DECODING</text>
+  <text x="456" y="160" fill="#F3F6F1" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="650">Speculative decoding</text>
+  <text x="456" y="194" fill="#B7C2BA" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17">Acceptance, step latency,</text>
+  <text x="456" y="220" fill="#B7C2BA" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17">and draft depth.</text>
+
+  <rect x="808" y="78" width="352" height="166" rx="14" fill="#1C2226" stroke="#2C3632"/>
+  <rect x="808" y="78" width="8" height="166" rx="4" fill="#6B93FF"/>
+  <text x="840" y="122" fill="#6B93FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.4">03  DATA</text>
+  <text x="840" y="160" fill="#F3F6F1" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="650">Synthetic pipelines</text>
+  <text x="840" y="194" fill="#B7C2BA" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17">Corpus checks and token</text>
+  <text x="840" y="220" fill="#B7C2BA" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17">statistics for training data.</text>
+</svg>
