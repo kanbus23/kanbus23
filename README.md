@@ -36,6 +36,7 @@ The repositories below are tested Python libraries and CLIs. They train or simul
 | --- | --- |
 | [bpe-token-lab](https://github.com/kanbus23/bpe-token-lab) | Trains a byte-level BPE tokenizer, checks encode/decode round-trips, and reports fertility and bytes per token. |
 | [spec-decode-sim](https://github.com/kanbus23/spec-decode-sim) | Models speculative-decoding acceptance, step latency, speedup versus autoregressive decoding, and optimal draft depth. |
+| [moe-router-sim](https://github.com/kanbus23/moe-router-sim) | Simulates MoE top-k routing, Switch/GShard auxiliary load-balancing loss, expert-utilization Gini and CV, and capacity-factor token drops. |
 
 ## Stack
 
