@@ -38,6 +38,7 @@ The repositories below are tested Python libraries and CLIs. They train or simul
 | [spec-decode-sim](https://github.com/kanbus23/spec-decode-sim) | Models speculative-decoding acceptance, step latency, speedup versus autoregressive decoding, and optimal draft depth. |
 | [moe-router-sim](https://github.com/kanbus23/moe-router-sim) | Simulates MoE top-k routing, Switch/GShard auxiliary load-balancing loss, expert-utilization Gini and CV, and capacity-factor token drops. |
 | [agent-router-lab](https://github.com/kanbus23/agent-router-lab) | Simulates and evaluates routing agent tasks between small/fast and frontier models under accuracy, latency, and cost constraints. |
+| [multi-agent-debate-sim](https://github.com/kanbus23/multi-agent-debate-sim) | Simulates debate and voting among N agents with configurable accuracy and correlation, comparing majority, weighted, and judge aggregation. |
 
 ## Stack
 
