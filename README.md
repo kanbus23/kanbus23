@@ -16,6 +16,7 @@
   <img alt="Tokenizer" src="https://img.shields.io/badge/Tokenizer-1C2126?style=for-the-badge">
   <img alt="Speculative decoding" src="https://img.shields.io/badge/Speculative%20Decoding-2454D6?style=for-the-badge">
   <img alt="Synthetic data" src="https://img.shields.io/badge/Synthetic%20Data-5E8F00?style=for-the-badge">
+  <a href="https://kanbus23.github.io"><img alt="Blog" src="https://img.shields.io/badge/Blog-1C2126?style=for-the-badge&logo=rss&logoColor=2DFF9A"></a>
 </p>
 
 ## About
